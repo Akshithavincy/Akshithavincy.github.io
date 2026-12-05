@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Thudum Akshithavincy - Portfolio</title>
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<nav>
+  <b>✨ Akshithavincy</b>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <!-- Your photo file must be named akshitha.jpg in same folder -->
+  <img src="vincyimage.jpeg" alt="Thudum Akshithavincy">
+  <h1>Hi, I'm Thudum Akshithavincy 👋</h1>
+  <p>Aspiring Web Developer | Student</p>
+  <p class="location">📍 Warangal, Telangana, India</p>
+  <button onclick="goToProjects()">View My Projects ↓</button>
+</div>
+
+<div class="section" id="about">
+  <h2>About Me</h2>
+  <p class="about-text">
+    Hello! I'm <b>Thudum Akshithavincy</b>, a passionate student from Warangal, Telangana.
+    My dream is to become a <b>Web Developer</b>. I love building real, useful websites that people can actually use.
+    Currently I am learning HTML, CSS and JavaScript and building projects every day.
+    I believe in learning by doing - every project makes me better.
+  </p>
+</div>
+
+<div class="section" id="skills">
+  <h2>My Skills</h2><br>
+  <div class="skills">
+    <span>🌐 HTML</span>
+    <span>🎨 CSS</span>
+    <span>⚡ JavaScript</span>
+    <span>🖨️ Print Report</span>
+    <span>📱 Responsive Design</span>
+    <span>💻 VS Code</span>
+  </div>
+</div>
+
+<div class="section" id="projects">
+  <h2>My Projects</h2><br>
+  <div class="projects">
+
+    <div class="card">
+      <h3>🏥 1. Patient BMI Calculator</h3>
+      <p>Enter Patient Name, Age, Gender, Height, Weight. It calculates BMI, shows Underweight / Normal / Overweight / Obese with Image, Doctor Suggestion, Diet Plan and Print Report feature.</p>
+      <a href="bmi.html" target="_blank">🔴 Live Demo</a>
+      <a href="#" class="green">View Code</a>
+      <p class="tech"><b>Tech:</b> HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+      <h3>✅ 2. Validation</h3>
+      <p>Validation of email id</p>
+      <a href="valid.html" target="_blank">🔴 Live Demo</a>
+      <a href="#" class="green">View Code</a>
+      <p class="tech"><b>Tech:</b> HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+      <h3>🧮 3. card</h3>
+      <p>designed a card to show discounts in ecommerce website</p>
+      <a href="assignment.html" target="_blank">🔴 Live Demo</a>
+      <a href="#" class="green">View Code</a>
+      <p class="tech"><b>Tech:</b> HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+      <h3>🌦️ 4. Weather App (Coming Soon)</h3>
+      <p>Enter city name and get weather. I am building this next as my next project.</p>
+      <a href="#" target="_blank">🔴 Live Demo</a>
+      <a href="#" class="green">View Code</a>
+      <p class="tech"><b>Tech:</b> HTML, CSS, JavaScript + API</p>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" id="contact">
+  <h2>Contact Me</h2>
+  <p class="contact-sub">Want to work with me? Or give me an Internship? Message me!</p>
+  <p>📧 Email: akshithavincy@gmail.com</p>
+  <p>&#128222Phone number:9493793968</p>
+  <p>📸 Instagram: @vincy_raj_07</p>
+  <p>📍 Location: Warangal, Telangana, India</p>
+  <br>
+  <input type="text" id="msgName" placeholder="Your Name">
+  <input type="text" id="msgText" placeholder="Your Message">
+  <button class="sendBtn" onclick="sendMsg()">Send Message</button>
+  <p id="thanks"></p>
+</div>
+
+<footer>
+  Made with ❤️ by Thudum Akshithavincy | © 2026 All Rights Reserved
+</footer>
+
+<script src="portfolio.js"></script>
+</body>
+</html>
