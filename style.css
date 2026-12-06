@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #25283d;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px #00000012;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #6554c0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+    margin: 0 10px;
+}
+
+.nav-links a:hover {
+    color: #6554c0;
+}
+
+button {
+    cursor: pointer;
+}
+
+#themeBtn {
+    padding: 9px 15px;
+    border: 1px solid #6554c0;
+    border-radius: 20px;
+    background: transparent;
+    color: inherit;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #e9e5ff, #f8f7ff);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.small {
+    color: #6554c0;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+.hero h3 {
+    color: #6554c0;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 20px 8px 0 0;
+    padding: 10px 20px;
+    background: #6554c0;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.outline {
+    background: transparent;
+    color: #6554c0;
+    border: 1px solid #6554c0;
+}
+
+section {
+    padding: 55px 10%;
+}
+
+section h2 {
+    color: #6554c0;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.content, .card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+.card span {
+    color: #6554c0;
+}
+
+.card h3, .content h3 {
+    margin: 10px 0;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+.tags span, .skills button {
+    display: inline-block;
+    padding: 7px 14px;
+    margin: 5px;
+    border-radius: 20px;
+    background: #eeeaff;
+    color: #6554c0;
+    border: none;
+}
+
+.skills {
+    margin: 12px 0 25px;
+}
+
+.skills button.active {
+    background: #6554c0;
+    color: white;
+}
+
+.hint {
+    color: gray;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #25283d;
+    color: white;
+}
+
+/* Dark Mode */
+
+body.dark {
+    background: #171827;
+    color: #eee;
+}
+
+body.dark header,
+body.dark .card,
+body.dark .content {
+    background: #25283d;
+}
+
+body.dark .hero {
+    background: linear-gradient(120deg, #25283d, #171827);
+}
+
+body.dark .nav-links a {
+    color: white;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+
+.certifications {
+    background: #0b1120;
+    color: white;
+    padding: 60px 5%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-heading span {
+    background: #12344b;
+    color: #38bdf8;
+    padding: 12px 25px;
+    border-radius: 30px;
+    letter-spacing: 4px;
+}
+
+.section-heading h1 {
+    font-size: 38px;
+    margin-top: 35px;
+}
+
+.certification-container {
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.certificate-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #192338;
+    border: 1px solid #29364e;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.cert-icon {
+    min-width: 70px;
+    height: 70px;
+    background: #123b56;
+    color: #38bdf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    border-radius: 17px;
+}
+
+.cert-info h3 {
+    color: #f1f5f9;
+    font-size: 21px;
+}
+
+.cert-info p {
+    color: #94a3b8;
+    font-size: 17px;
+}
+}
